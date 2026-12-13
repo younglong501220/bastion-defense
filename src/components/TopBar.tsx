@@ -47,7 +47,7 @@ export const TopBar: React.FC<TopBarProps> = ({
   };
 
   return (
-    <header className="w-full max-w-[960px] bg-stone-900/95 border-b-2 border-amber-800/80 px-4 py-2 flex flex-wrap items-center justify-between shadow-xl text-stone-200 select-none">
+    <header data-lf="keep" className="w-full max-w-[960px] bg-stone-900/95 border-b-2 border-amber-800/80 px-4 py-2 flex flex-wrap items-center justify-between shadow-xl text-stone-200 select-none">
       {/* Stage & Kingdom Emblem */}
       <div className="flex items-center gap-3">
         <div className="flex items-center gap-1.5 font-bold tracking-wide text-amber-400">

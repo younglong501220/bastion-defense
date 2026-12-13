@@ -190,7 +190,7 @@ export default function App() {
         />
 
         {/* Canvas Battlefield Area */}
-        <div className="relative w-full aspect-[960/600] bg-stone-950 overflow-hidden">
+        <div data-lf="frame" className="relative w-full aspect-[960/600] bg-stone-950 overflow-hidden">
           <canvas
             ref={canvasRef}
             width={CANVAS_WIDTH}

@@ -289,7 +289,7 @@ export class GameEngine {
     return nearest;
   }
 
-  // Early wave call bonus (Kingdom Rush signature mechanic!)
+  // Early wave call bonus (bonus for calling waves early)
   public callEarlyWave(): boolean {
     if (this.isVictory || this.isGameOver) return false;
     if (this.currentWave >= this.maxWaves && !this.waveInProgress) return false;

@@ -369,7 +369,7 @@ export default function App() {
       <footer className="mt-3 text-stone-400 text-xs flex flex-wrap items-center justify-center gap-4 text-center">
         <span>快捷鍵：[1] 召喚援軍 · [2] 火雨隕石 · [3] 英雄聖光斬 · [4] 操控英雄 · [U] 升級選中塔 · [L] 戰鬥日誌 · [空白鍵] 暫停</span>
         <span>·</span>
-        <span className="text-amber-400/90 font-medium">王國防衛戰 (Kingdom Rush Style) 經典 2D 策略重現</span>
+        <span className="text-amber-400/90 font-medium">城堡塔防 Bastion Defense · 原創 2D 策略塔防</span>
       </footer>
     </div>
   );

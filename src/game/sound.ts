@@ -1,5 +1,5 @@
 /**
- * Web Audio API Sound Effects Synthesizer for Kingdom Rush style sound design
+ * Web Audio API Sound Effects Synthesizer for tower-defense sound design
  */
 class SoundEngine {
   private ctx: AudioContext | null = null;

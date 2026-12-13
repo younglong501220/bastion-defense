@@ -28,7 +28,7 @@ export const VictoryModal: React.FC<VictoryModalProps> = ({
         </div>
 
         <h2 className="font-serif font-black text-2xl text-amber-300 tracking-wide">
-          王國防衛勝利！
+          城堡防衛勝利！
         </h2>
         <p className="text-sm text-stone-300 mt-1">{ratingText}</p>
 
